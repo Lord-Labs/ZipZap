@@ -10,14 +10,14 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@tauri-apps/api": "2.12.4",
-    "svelte": "5.57.2"
+    "@tauri-apps/api": "2.13.0",
+    "svelte": "5.63.0"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
-    "@tauri-apps/cli": "2.12.3",
-    "svelte-check": "4.7.7",
-    "typescript": "7.0.2",
-    "vite": "8.3.4"
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@tauri-apps/cli": "2.13.1",
+    "svelte-check": "4.8.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
   }
 }
